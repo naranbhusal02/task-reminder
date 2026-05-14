@@ -22,12 +22,12 @@
 ## 🚀 Getting Started
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/naranbhusal02/task-reminder.git
 ```
 
 ### 2️⃣ Navigate to the project directory
 ```bash
-cd your-repo-name
+cd task-reminder
 ```
 
 ### 3️⃣ Install dependencies
